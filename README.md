@@ -46,7 +46,7 @@
 | **Automated Wazuh SIEM Factory** | Automated deployment pipeline for Wazuh SIEM appliances, OpenSearch index patterns, IOC feed ingestion, and agent enrollment | `Ansible` `Wazuh` `Bash` |
 | **Self-Healing vSOC Lab** | Virtual Security Operations Center running Proxmox VE inside Hyper-V with automated firewall active response | `Proxmox` `Wazuh` `Tailscale` |
 | **Credit Risk & Stress Testing Pipeline** | End-to-end ETL, Random Forest risk classification, SQL Star Schema modeling, and Power BI dashboards | `Python` `Scikit-Learn` `SQL` `Power BI` |
-| **The People's Mesh Network** | Decentralized Tier-0 community mesh architecture combining encrypted IPv6 routing over Wi-Fi HaLow and LoRa | `Reticulum` `Yggdrasil` `LoRa` |
+
 
 ---
 
