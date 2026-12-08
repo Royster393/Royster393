@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Joel+Roy+%7C+Security+Operations+%26+Infrastructure;Wazuh+SIEM+%E2%80%A2+Ansible+Automation+%E2%80%A2+Linux;Building+Self-Healing+Labs+%26+Data+Pipelines" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Joel+Roy+%7C+Security+Operations+%26+Infrastructure;Wazuh+SIEM+%E2%80%A2+Ansible+Automation+%E2%80%A2+Linux;Building+Self-Healing+Labs+%26+Data+Pipelines" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-royster.ca-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://royster.ca)
 [![GitHub](https://img.shields.io/badge/GitHub-Royster393-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Royster393)
