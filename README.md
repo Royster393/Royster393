@@ -8,7 +8,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-royster.ca-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8)](https://royster.ca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/joelroy393/)
-[![Location](https://img.shields.io/badge/Windsor,_ON-Canada-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)](https://royster.ca)
 ![Status](https://img.shields.io/badge/Status-Open_to_work-22C55E?style=for-the-badge&labelColor=0F172A)
 
 <sub>**Open to:** IT Support · Security Operations · Data Analytics · Technical Sales</sub>
@@ -24,7 +23,6 @@ I'm a Computer Science graduate (B.Sc., Applied IT minor, University of Windsor)
 ```yaml
 name:      Joel Roy
 handle:    royster393
-location:  Windsor, Ontario, Canada
 education: B.Sc. Computer Science, minor in Applied IT (University of Windsor, 2026)
 focus:
   - Security operations and SIEM engineering
@@ -140,24 +138,6 @@ I'm actively looking for my next role. If you're hiring for IT support, SOC or s
 
 <br>
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Royster393&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Royster393&show_icons=true&theme=default&hide_border=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Royster393&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Royster393&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Royster393&layout=compact&theme=default&hide_border=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Royster393&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-</picture>
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Royster393&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
