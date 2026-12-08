@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=210&section=header&text=Joel%20Roy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Security%20Operations%20%26%20Infrastructure&descSize=18&descAlignY=58" alt="Joel Roy banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=210&section=header&text=Joel%20Roy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Security%20Operations%20and%20Infrastructure&descSize=18&descAlignY=58" alt="Joel Roy banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=800&lines=Wazuh+SIEM+%E2%80%A2+Ansible+Automation+%E2%80%A2+Linux;Building+Self-Healing+Labs+%26+Data+Pipelines;Detect.+Automate.+Repeat." alt="Wazuh SIEM, Ansible Automation, Linux" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=800&lines=Wazuh+SIEM+%E2%80%A2+Ansible+Automation+%E2%80%A2+Linux;Building+Self-Healing+Labs+and+Data+Pipelines;Detect.+Automate.+Repeat." alt="Wazuh SIEM, Ansible Automation, Linux" />
 
 <br><br>
 
